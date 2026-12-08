@@ -1,0 +1,121 @@
+{
+  "reciprocity_identity": {
+    "checked": 47761,
+    "mismatches": 0
+  },
+  "T_chi_measurements": [
+    {
+      "X": 200000,
+      "theta": 0.55,
+      "Q": 823,
+      "T_over_XQ": 1.320121,
+      "Tchi_over_XQ": -0.006606,
+      "ratio_abs": 0.005004
+    },
+    {
+      "X": 200000,
+      "theta": 0.65,
+      "Q": 2790,
+      "T_over_XQ": 1.299027,
+      "Tchi_over_XQ": -0.004555,
+      "ratio_abs": 0.003506
+    },
+    {
+      "X": 200000,
+      "theta": 0.75,
+      "Q": 9457,
+      "T_over_XQ": 1.305048,
+      "Tchi_over_XQ": -0.000868,
+      "ratio_abs": 0.000665
+    },
+    {
+      "X": 1000000,
+      "theta": 0.55,
+      "Q": 1995,
+      "T_over_XQ": 1.315242,
+      "Tchi_over_XQ": -0.001583,
+      "ratio_abs": 0.001203
+    },
+    {
+      "X": 1000000,
+      "theta": 0.65,
+      "Q": 7943,
+      "T_over_XQ": 1.318521,
+      "Tchi_over_XQ": -0.001203,
+      "ratio_abs": 0.000912
+    },
+    {
+      "X": 1000000,
+      "theta": 0.75,
+      "Q": 31622,
+      "T_over_XQ": 1.317135,
+      "Tchi_over_XQ": -0.001164,
+      "ratio_abs": 0.000883
+    }
+  ],
+  "tabela_and_HL": {
+    "mean_global_thick": 10.5,
+    "mean_rigid_8classes": 6.0,
+    "rank0_cells_out_of_32": 8,
+    "hl_mean_S35": 6.939881,
+    "hl_threshold_S35": 7.86862
+  },
+  "Q2_universal_points": {
+    "thick_Q2_checks": 512,
+    "thin_Q2_checks": 40
+  },
+  "selmer_2k_tower_ceilings": [
+    {
+      "u": 2.5,
+      "J3": 0.0,
+      "s2": 0.8979,
+      "s4": 0.8877,
+      "s8": 0.8827,
+      "sinf": 0.8779
+    },
+    {
+      "u": 3.0,
+      "J3": 0.0,
+      "s2": 0.8227,
+      "s4": 0.7936,
+      "s8": 0.7806,
+      "sinf": 0.7684
+    },
+    {
+      "u": 3.5,
+      "J3": 0.0466,
+      "s2": 0.7734,
+      "s4": 0.722,
+      "s8": 0.7012,
+      "sinf": 0.6826
+    },
+    {
+      "u": 4.0,
+      "J3": 0.1472,
+      "s2": 0.7503,
+      "s4": 0.6698,
+      "s8": 0.6412,
+      "sinf": 0.6172
+    }
+  ],
+  "thick_4type_rigidity": {
+    "q0_primes_tested": 12,
+    "n_max": 8000,
+    "total_curves": 2259,
+    "distributions": {
+      "PP": {
+        "4": 311
+      },
+      "PE": {
+        "8": 556
+      },
+      "EP": {
+        "8": 551
+      },
+      "EE": {
+        "4": 469,
+        "16": 372
+      }
+    }
+  }
+}
