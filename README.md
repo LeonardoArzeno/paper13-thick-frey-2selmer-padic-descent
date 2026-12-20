@@ -1,8 +1,8 @@
 # Unconditional Power-Saving 2-Selmer Equidistribution on Thickened Frey Prime Triples, Complete p-Adic Hensel Verification in Lean 4, and the Exact EE_16 Criterion
 
-Paper 13 (thick Frey, v1.2.0) ? Leonardo Arzeno (ORCID [0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))
+Paper 13 (thick Frey, v1.2.0) · Leonardo Arzeno (ORCID [0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))
 
-Zenodo: version `v1.2.0` [10.5281/zenodo.25453197](https://doi.org/10.5281/zenodo.25453197) ([record](https://zenodo.org/records/25453197)) ? previous version `v1.1` [10.5281/zenodo.24844884](https://doi.org/10.5281/zenodo.24844884) ? all versions [10.5281/zenodo.24843904](https://doi.org/10.5281/zenodo.24843904).
+Zenodo: version `v1.2.0` [10.5281/zenodo.25453197](https://doi.org/10.5281/zenodo.25453197) ([record](https://zenodo.org/records/25453197)) · previous version `v1.1` [10.5281/zenodo.24844884](https://doi.org/10.5281/zenodo.24844884) · all versions [10.5281/zenodo.24843904](https://doi.org/10.5281/zenodo.24843904).
 
 ## Highlights of v1.2.0 (2026-12-20)
 
