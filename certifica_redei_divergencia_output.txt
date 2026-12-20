@@ -1,0 +1,35 @@
+=== AGULHA #2 AUDIT: Barrier A (jacobsthal_exponents vs Paper 9) & Barrier B (Bhargava-Ho / Redei divergence) ===
+
+[1] Barrier A check: linear-sieve lower bound ratio P_{1,inf} / P_{1,HL} = f(theta * u) / (e^gamma * omega(u))
+    (Paper 9 Table 3: Barrier A needs ratio >= 0.5428 at u=3.0, >= 0.6680 at u=3.3 for s_2!)
+  u=2.967 (varpi=0.3370, rough-both-sides!) | omega(u) = 0.56505:
+    theta=0.5000 (BV 0.500                   ): s=1.4835 -> P1_inf/P1_HL = 0.0000
+    theta=0.5714 (BFI 4/7=0.571              ): s=1.6954 -> P1_inf/P1_HL = 0.0000
+    theta=0.6168 (Pascadi 66/107=0.617       ): s=1.8301 -> P1_inf/P1_HL = 0.0000
+    theta=0.6250 (5/8 smooth LP ceiling      ): s=1.8544 -> P1_inf/P1_HL = 0.0000
+    theta=0.8010 (Paper 9 crit s_2 (0.801)   ): s=2.3766 -> P1_inf/P1_HL = 0.4760
+    theta=0.8480 (Paper 9 crit |Sel2| (0.848)): s=2.5160 -> P1_inf/P1_HL = 0.5853
+    theta=1.0000 (FULL EH[1]                 ): s=2.9670 -> P1_inf/P1_HL = 0.8070
+  u=3.000 (Paper 9 canonical) | omega(u) = 0.56438:
+    theta=0.5000 (BV 0.500                   ): s=1.5000 -> P1_inf/P1_HL = 0.0000
+    theta=0.5714 (BFI 4/7=0.571              ): s=1.7143 -> P1_inf/P1_HL = 0.0000
+    theta=0.6168 (Pascadi 66/107=0.617       ): s=1.8505 -> P1_inf/P1_HL = 0.0000
+    theta=0.6250 (5/8 smooth LP ceiling      ): s=1.8750 -> P1_inf/P1_HL = 0.0000
+    theta=0.8010 (Paper 9 crit s_2 (0.801)   ): s=2.4030 -> P1_inf/P1_HL = 0.4994
+    theta=0.8480 (Paper 9 crit |Sel2| (0.848)): s=2.5440 -> P1_inf/P1_HL = 0.6051
+    theta=1.0000 (FULL EH[1]                 ): s=3.0000 -> P1_inf/P1_HL = 0.8188
+  u=3.299 (varpi=0.3031, prime-one-side!) | omega(u) = 0.56110:
+    theta=0.5000 (BV 0.500                   ): s=1.6495 -> P1_inf/P1_HL = 0.0000
+    theta=0.5714 (BFI 4/7=0.571              ): s=1.8851 -> P1_inf/P1_HL = 0.0000
+    theta=0.6168 (Pascadi 66/107=0.617       ): s=2.0349 -> P1_inf/P1_HL = 0.0601
+    theta=0.6250 (5/8 smooth LP ceiling      ): s=2.0619 -> P1_inf/P1_HL = 0.1038
+    theta=0.8010 (Paper 9 crit s_2 (0.801)   ): s=2.6425 -> P1_inf/P1_HL = 0.6693
+    theta=0.8480 (Paper 9 crit |Sel2| (0.848)): s=2.7976 -> P1_inf/P1_HL = 0.7472
+    theta=1.0000 (FULL EH[1]                 ): s=3.2990 -> P1_inf/P1_HL = 0.8995
+
+[2] Unfiltered 1-parameter family E^{(n)}: y^2 = x(x-n)(x+2) on ALL squarefree n == 5 (mod 8) up to X = 2,000,000:
+    (Lower floor from Redei index: 4 * 2^{max(|omega(n)-omega(n+2)| - 1, 0)}; shows divergence as X grows!)
+    X=   10,000 (#sf n==5 mod 8 =     808): E[|w1-w2|]=0.9059 (max=3) | avg Redei floor on |Sel_2| =    4.950  (already >> 7.869 and DIVERGING!)
+    X=  100,000 (#sf n==5 mod 8 =   8,074): E[|w1-w2|]=0.9895 (max=4) | avg Redei floor on |Sel_2| =    5.342  (already >> 7.869 and DIVERGING!)
+    X=  500,000 (#sf n==5 mod 8 =  40,324): E[|w1-w2|]=1.0434 (max=5) | avg Redei floor on |Sel_2| =    5.599  (already >> 7.869 and DIVERGING!)
+    X=2,000,000 (#sf n==5 mod 8 = 161,364): E[|w1-w2|]=1.0847 (max=5) | avg Redei floor on |Sel_2| =    5.808  (already >> 7.869 and DIVERGING!)
